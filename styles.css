@@ -23,3 +23,5 @@ h1,h2,h3,.document-card strong,.gallery-caption strong,.contact-link strong{font
 @media(max-width:760px){.portrait-photo{height:300px}.gallery-grid{gap:10px}.gallery-card{padding:6px}.gallery-caption{padding:9px 4px 6px}.gallery-caption strong{font-size:13px}}
 
 
+
+.stcw-record{min-height:150px}
