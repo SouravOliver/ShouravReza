@@ -26,6 +26,8 @@ h1,h2,h3,.document-card strong,.gallery-caption strong,.contact-link strong{font
 .menu-toggle svg,.viewer-tools svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .menu-toggle svg path{stroke:#d7eef7}
 @media(max-width:760px){.menu-toggle{display:grid}}
+.menu-toggle svg{vertical-align:middle}
+@media(max-width:760px){.menu-toggle{position:relative;z-index:6;width:44px;height:44px;padding:8px;border:1px solid #679ab0;border-radius:3px;background:transparent;color:#d7eef7}}
 .viewer-tools button{display:grid;place-items:center;flex:none}
 .viewer-tools .viewer-close svg{width:20px;height:20px}
 .viewer-tools button:focus-visible,.menu-toggle:focus-visible{outline:2px solid #58a8c7;outline-offset:3px}
